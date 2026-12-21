@@ -26,12 +26,14 @@
   Adam Elmachtoub, Rachitesh Kumar, *Haixiang Lan* (￥\\\alpha￥-￥\\\beta￥)\n
   In Preparation\n
 
-- Pretrain-Then-Calibrate: Enhancing Optimality-Feasibility Tradeoff in Safe Contextual Optimization\n
-  *Haixiang Lan*, Tianyu Wang, Henry Lam \n
-  Submitted\n
-  Preliminary version appeared in NeurIPS 2026 OPT Workshop on Optimization for Machine Learning\n
 
 == Publications
+
+- [https://opt-ml.org/papers/2026/paper142.pdf Pretrain-Then-Calibrate: Enhancing Optimality-Feasibility Tradeoff in Safe Contextual Optimization]\n
+  *Haixiang Lan*, Tianyu Wang, Henry Lam \n
+  Accepted to The 15th International Conference on Learning Representations\n
+  Preliminary version appeared in NeurIPS 2026 OPT Workshop on Optimization for Machine Learning\n
+
 
 - [https://www.arxiv.org/abs/2510.18215 The Bias-Variance Tradeoff in Data-Driven Optimization: A Local Misspecification Perspective]\n
 # Adam Elmachtoub, Henry Lam, *Haixiang Lan*, Haofeng Zhang{{<sup>*</sup>}} \n
